@@ -1,91 +1,41 @@
-<h1 align="center">Hi 👋, I'm Nik123-py</h1>
-<h3 align="center">🔒 Cybersecurity  | Kernel Developer | Pentester in Training|Web developer|Web3 Enthusiast</h3>
+<h1 align="center">Hi, I'm Nikhilesh Sharma</h1> <h3 align="center">AI Security | Offensive Security | Machine Learning</h3> <p align="center"> <a href="https://www.linkedin.com/in/nikhilesh-sharma-629b84329/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <img src="https://img.shields.io/badge/Open%20to-Summer%202027%20Research%20Internships-2EA44F?style=for-the-badge" alt="Open to summer 2027 research internships" /> </p>
+About me
 
-<p align="center">
-  
+Third-year Computer Science student at SRM Institute of Science and Technology, Chennai. I work where offensive security meets machine learning: autonomous red teaming, ML-based detection, and the security of ML systems themselves.
 
+Research intern at IIT (BHU) Varanasi with Dr. Tanima Dutta, working on robust unsupervised domain adaptation
+C# Developer at Capsule Vertical LLP
+Writing a paper on ART-AI, my autonomous red-teaming platform
+Open to summer 2027 research internships in AI security
+Featured projects
+ART-AI: Autonomous red-teaming platform. A Q-learning agent guided by Exploit-DB hints chooses attack paths against a sandboxed Docker lab. Python, FastAPI, PyTorch, React.
+Netra: Network intrusion detection and response. Signature rules, Random Forest and an autoencoder trained on CIC-IDS2017 score live flows, and detected sources are blocked with iptables.
+AuthWho: Continuous behavioural biometric authentication for web sessions, using typing rhythm and pointer movement to check that the same person is still using the session.
+The Sentinel: Spam and phishing detection that combines TF-IDF and DistilBERT scores, explains each verdict, and tracks sender trust in a graph.
+Railway structural health monitoring: Big data pipeline for real-time railway sensor data built on Kafka, Spark and HDFS.
+GramVikas: Agricultural marketplace built with React, Node.js and PostgreSQL.
 
-</p>
+Smaller systems and security work: a SYN scanner in Go, a tiny x86 bootloader in assembly, a pointer integrity monitor in C, a malware analysis tool in Java and an ML malware detection model.
 
-
----
-
-### 🚀 About Me
-
-- 🔭 I’m currently working on **developing different cyber security tools/malware for testing**
-- 🌱 I’m learning **C++, Pentesting, Rust, Malware Development**
-- 🤝 I’m looking to **collaborate** on GitHub
-- 🤔 Need help with: **Assembly & OS Development**
-- 💼 How to reach me: [LinkedIn](https://www.linkedin.com/in/nikhilesh-sharma-629b84329/)
-
----
-
-### 🧠 What I'm Learning & Exploring
-
-- 🧬 Low-level programming: **Assembly**, **C++**, **C**
-- 🛡️ **Cybersecurity** and **Offensive Security**
-- 💻 **Web application security**
-- 🔍 **Vulnerability detection & patching**
-- 🧪 **Malware analysis & threat modeling**
-
----
-
-### 💻 Operating Systems I Use
- <p align="center"> <img src="https://img.icons8.com/color/96/windows-10.png" alt="Windows" title="Windows" height="60"/> &nbsp;&nbsp; <img src="https://img.icons8.com/?size=100&id=qBWtR72kluCU&format=png&color=000000" alt="Kali Linux" title="Kali Linux" height="60"/> &nbsp;&nbsp; <img src="https://img.icons8.com/?size=100&id=uIXgLv5iSlLJ&format=png&color=000000" alt="Arch Linux" title="Arch Linux" height="60"/> &nbsp;&nbsp; <img src="https://img.icons8.com/?size=100&id=jboFV8ZOXgZR&format=png&color=000000" alt="Ubuntu" title="Ubuntu" height="60"/> </p> 
-
----
-
-### 🛠️ My Toolkit
-
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FC8135?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-003B57?style=for-the-badge&logo=metasploit&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-0071C5?style=for-the-badge&logo=nmap&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![ZAP](https://img.shields.io/badge/OWASP%20ZAP-89CFF0?style=for-the-badge&logo=owasp&logoColor=black)
-![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
-![John the Ripper](https://img.shields.io/badge/John%20the%20Ripper-990000?style=for-the-badge)
-![Aircrack-ng](https://img.shields.io/badge/Aircrack--ng-000000?style=for-the-badge)
-![SQLmap](https://img.shields.io/badge/SQLmap-FC3158?style=for-the-badge)
-![Hydra](https://img.shields.io/badge/Hydra-004466?style=for-the-badge)
-![OpenVAS](https://img.shields.io/badge/OpenVAS-6FBD2E?style=for-the-badge)
-![Maltego](https://img.shields.io/badge/Maltego-0073A9?style=for-the-badge)
-![Hashcat](https://img.shields.io/badge/Hashcat-CC0000?style=for-the-badge)
-
----
-### 🌐 Languages I Know
-
-<div style="display: flex; justify-content: center; align-items: center; gap: 1.5rem; padding: 1rem; background-color: #1a202c; border-radius: 1rem;">
-  <img src="https://img.icons8.com/color/48/000000/c-plus-plus-logo.png" alt="C++" title="C++" />
-  <img src="https://img.icons8.com/color/48/000000/c.png" alt="C" title="C" />
-  <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" alt="Java" title="Java" />
-  <img src="https://img.icons8.com/color/48/000000/javascript.png" alt="JavaScript" title="JavaScript" />
-  <img src="https://img.icons8.com/color/48/000000/typescript.png" alt="TypeScript" title="TypeScript" />
-  <img src="https://img.icons8.com/color/48/000000/html-5--v1.png" alt="HTML" title="HTML" />
-  <img src="https://img.icons8.com/color/48/000000/css3.png" alt="CSS" title="CSS" />
-  <img src="https://icons8.comundefined" alt="Assembly" title="Assembly" />
-</div>
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nik123-py&layout=donut&theme=tokyonight&hide_progress=true" alt="Top Languages" width="45%" />
-  
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nik123-py&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" width="45%" />
-</p>
-
----
-
-### 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/nikhilesh-sharma-629b84329/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Nik123-py&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
+Languages
+<p align="center"> <img src="https://skillicons.dev/icons?i=py,c,cpp,cs,java,go,ts,js&theme=dark" alt="Python, C, C++, C#, Java, Go, TypeScript, JavaScript" /> <br /> <img src="https://img.shields.io/badge/x86%20Assembly-6E4C13?style=for-the-badge" alt="x86 Assembly" /> </p>
+Frameworks and platforms
+<p align="center"> <img src="https://skillicons.dev/icons?i=pytorch,fastapi,react,nodejs,postgres,docker,linux,git&theme=dark" alt="PyTorch, FastAPI, React, Node.js, PostgreSQL, Docker, Linux, Git" /> </p>
+Security toolkit
+<p align="center"> <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" /> <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit" /> <img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge" alt="Nmap" /> <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" /> <img src="https://img.shields.io/badge/SQLmap-B22222?style=for-the-badge" alt="SQLmap" /> <img src="https://img.shields.io/badge/Hashcat-CC0000?style=for-the-badge" alt="Hashcat" /> </p>
+Operating systems I use
+<p align="center"> <img src="https://skillicons.dev/icons?i=kali,arch,ubuntu,windows&theme=dark" alt="Kali Linux, Arch Linux, Ubuntu, Windows" /> </p>
+Security
+Member of Pookie Bear, a global top-30 CTF team
+Top 500 on HackTheBox
+InCTF Nationals
+Bug bounty work and Android application penetration testing
+Current interests: MCP threat modelling and adversarial evasion of ML-based scanners
+Achievements
+Runner-up, Design Blitz Hackathon, IIT Madras E-Summit 2026
+Runner-up, Webathon, SRMIST
+Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate
+HackTheBox Academy, Linux Fundamentals
+GitHub stats
+<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=nik123-py&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nik123-py&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" /> </p> <p align="center"> <img src="https://streak-stats.demolab.com/?user=nik123-py&theme=tokyonight&hide_border=true" alt="GitHub streak" /> </p>
+<p align="center"> <a href="https://www.linkedin.com/in/nikhilesh-sharma-629b84329/"><img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a> <br /><br /> <img src="https://komarev.com/ghpvc/?username=Nik123-py&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> </p>
